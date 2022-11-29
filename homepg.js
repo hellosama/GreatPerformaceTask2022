@@ -4,6 +4,8 @@ function goToNextPage(nextPage)
     location.replacePage(nextPage);
 }
 
+
+/*
 var quotes=new Array();
 quotes[0]="<q>Help!</q>";
 quotes[1]="<q>What's going on?</q>";
@@ -98,5 +100,8 @@ function getQuote(){
         output += " - " + names[namesIndex] + "<br>";
         document.getElementById("result").innerHTML = output;
 }
+
+//# for id and .__ for div when calling them in css
+*/
 
 //# for id and .__ for div when calling them in css
