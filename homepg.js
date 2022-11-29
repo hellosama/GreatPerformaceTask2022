@@ -3,7 +3,10 @@ function goToNextPage(nextPage)
     window.location.href = nextPage;
     location.replacePage(nextPage);
 }
-
+function displayInstructions()
+{
+    alert("These are the instructions.");
+}
 
 /*
 var quotes=new Array();
