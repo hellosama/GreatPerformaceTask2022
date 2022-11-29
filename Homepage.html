@@ -8,14 +8,20 @@
     </head>
     <body>
         <p id="page">
-            Welcome! Here are some instructions on how to prepare for your first Earthquake.
+            Welcome! You are in an Earthquake.
             <br>
-            Click the button below to begin
+            Click Start to begin. Click Instructions to see how to play.
         </p>
         <br>
         <br>
-        <button class="button" onclick="goToNextPage('FirstPage.html')">
+        <div class="container">
+            <button id="button1" onclick="goToNextPage('FirstPage.html')">
             Start
-        </button>
+            </button>
+            <button id="button2">
+            Instructions
+            </button>
+        </div>
+        
     </body>
 </html>
