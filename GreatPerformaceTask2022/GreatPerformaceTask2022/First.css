@@ -1,0 +1,38 @@
+body{
+    background-image: url("Outside.png");
+    text-align: center;
+    margin-top: 80px;
+    font-family: cursive;
+    font-size: 20px;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+
+#button1{
+    font-family: monospace;
+    font-size: 20px;
+    border-radius: 5px;
+    border-bottom-style: hidden;
+    background: pink;
+    
+}
+#button2{
+    font-family: monospace;
+    font-size: 20px;
+    border-radius: 5px;
+    border-bottom-style: hidden;
+    background: pink;
+    
+}
+
+#button3{
+    font-family: monospace;
+    font-size: 20px;
+    border-radius: 5px;
+    border-bottom-style: hidden;
+    background: pink;
+    
+}

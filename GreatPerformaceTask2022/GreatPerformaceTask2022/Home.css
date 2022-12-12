@@ -1,0 +1,44 @@
+body{
+    background-image: url("unnamed.jpg");
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: 100%;
+    text-align: center;
+}
+
+#page{
+    margin-top: 300px;
+    color:crimson;
+    text-align: center;
+    font-family: cursive;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.container{
+    margin-top: 100px;
+    text-align: center;
+}
+
+#button1 {
+    font-family: cursive;
+    font-size: 40px;
+}
+
+#button2 {
+    font-family: cursive;
+    font-size: 40px;
+}
+
+.at_home
+{
+    background-image: url("home.gif");
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: 100%;
+    text-align: center;
+}
+
+/*<button class="button1" onclick="goToNextPage('Outside_8.0_RichterScale.html')">*/ 

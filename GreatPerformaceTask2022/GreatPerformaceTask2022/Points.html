@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8">
+        <title>EARTHQUAKE SIMULATION</title>
+        <link rel="stylesheet" href="Home.css">
+        
+    </head>
+    <body class="at_home" onload="showpoints">
+        <p id="page">
+            Result Page <!--You should add and subtract points here -->
+        </p>
+        <br>
+        <br>
+        <div class="container">
+            <button id="button1" onclick="openLink()"> 
+            Continue Game
+            </button>
+            <div id="point"></div>
+        </div>
+        <script src="homepg.js"></script>
+    </body>
+</html>
+
+<script>
+    
+    var points_2 = localStorage.getItem('myValue');
+    document.getElementById("point").innerHTML = "Points = " + points_2;
+    
+</script>
