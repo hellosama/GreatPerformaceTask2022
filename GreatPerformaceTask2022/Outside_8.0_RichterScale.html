@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>SITUATION</title>
+        <style>
+             * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                }
+
+            body {
+                background-image: url(Outside.png);
+                font-family: 'Roboto', Helvetica, sans-serif;
+            }
+
+            .app {
+                display: flex;
+                flex-flow: column;
+
+                width: 100vw;
+                height: 100vh;
+            }
+
+            header {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 60px;
+            }
+
+            .lists {
+                display: flex;
+                flex: 1;
+                width: 100%;
+                overflow-x: scroll;
+            }
+
+            .lists .list {
+                display: flex;
+                flex-flow: column;
+                flex: 1;
+
+                width: 100%;
+                min-width: 250px;
+                max-width: 350px;
+                height: 100%;
+                min-height: 150px;
+
+                background-color: darkseagreen;
+                margin: 0 15px;
+                padding: 8px;
+                transition: all 0.2s linear;
+            }
+
+            .lists .list .list-item {
+                background-color: #F3F3F3;
+                border-radius: 8px;
+                padding: 15px 20px;
+                text-align: center;
+                margin: 4px 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <p id="page">
+            The earthquake is now at a 8.0. The trees are falling and you are having trouble walking. You also see a group of people leaving their homes screaming their heads off. What do you do? 
+        </p>
+        <br>
+
+        <div class="container1">
+            <button class="button1" onclick="goToNextPage('Points.html'); resetpoints();">
+                Run to your car; you need materials
+            </button>
+            <button id="button2" onclick="openLink()">
+                Group with your neighbors heading back to their homes
+            </button>
+
+            <button id="button3" onclick="openLink()">
+                Move to a clear area
+            </button>
+        <!--
+            <asp:DataList ID="d1Products" RepeatDirections="Horizontal" RepeatColumns="3" runat="server">
+            </asp:DataList>
+            <div id="div1" ondrop="drop(event)" ondragover="allowDrop(event)" data-drop="drag1"></div>
+            <div id="div2" ondrop="drop(event)" ondragover="allowDrop(event)" data-drop="drag2"></div>
+            <div id="move">
+                <img id="drag1" src="apple.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
+                <img id="drag2" src="flashlight.jpg" draggable="true" ondragstart="drag(event)" width="50" height="50">
+                <img id="drag3" src="phonebattery.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
+                <img id="drag4" src="radio.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
+            </div>
+-->
+            <header>
+			<h1>DRAG n DROP</h1>
+            </header>
+            <div class="lists">
+                <div class="list">
+                    <div class="list-item" draggable="true">
+                        List item 1
+                        <img id="drag1" src="apple.png" draggable="true" ondragstart="drag(event)" width="50" height="50">     
+                    </div>
+                    <div class="list-item" draggable="true">
+                        List item 2
+                        <img id="drag2" src="flashlight.jpg" draggable="true" ondragstart="drag(event)" width="50" height="50">
+                    </div>
+                    <div class="list-item" draggable="true">
+                        List item 3
+                        <img id="drag3" src="phonebattery.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
+                    </div>
+                    <div class="list-item" draggable="true">
+                        List item 4
+                        <img id="drag4" src="radio.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
+                    </div>
+                </div>
+                <div class="list"></div>
+                <div class="list"></div>
+            </div>
+        </div>
+        <script src="homepg.js"></script>
+    </body> 
+</html>
+
+    
+<!--Still working on making this work-->
