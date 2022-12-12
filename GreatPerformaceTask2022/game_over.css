@@ -23,6 +23,15 @@
   top: 0;
   left: 0;
   width: 100%;
+    text-align: center;
+    margin-top: 80px;
+    font-family: cursive;
+    font-size: 20px;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
 }
 
 .color-overlay {
