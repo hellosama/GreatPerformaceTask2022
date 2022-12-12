@@ -25,7 +25,7 @@ function showpoints()
 }
 function addToValue(number)
 {
-     var points_local= parseInt(localStorage.getItem('myValue'));
+    var points_local= parseInt(localStorage.getItem('myValue'));
     points_local += number;
     localStorage.setItem("myValue", points_local);
    
@@ -61,12 +61,22 @@ function todo_0points()
 { 
     addToValue(0);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 function todo_1point()
 { 
     addToValue(1);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 
@@ -74,6 +84,11 @@ function todo_2points()
 { 
     addToValue(2);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 
@@ -81,6 +96,11 @@ function todo_3points()
 { 
     addToValue(3);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 
@@ -88,6 +108,11 @@ function todo_minus1point()
 { 
     addToValue(-1);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 
@@ -95,12 +120,22 @@ function todo_minus2points()
 { 
     addToValue(-2);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 function todo_minus3points()
 { 
     addToValue(-3);
     goToNextPage('Points.html');
+    if(points == 0)
+    {
+        resetpoints();
+
+    }
    
 }
 
@@ -111,10 +146,7 @@ function todo_reset()
     resetpoints();
 }
 
-if(points == 0)
-{
-    goToNextPage('AutomaticLoss.html');
-}
+
 
 /* the move to next page functions works fine; fix the points system*/
 var links = new Array();
@@ -126,7 +158,7 @@ links[4] = "Outside_5.0_RichterScale.html";
 links[5] = "Outside_6.0_RichterScale.html";
 links[6] = "Outside_7.0_RichterScale.html";
 links[7] = "Outside_8.0_RichterScale.html";
-links[8] = "Outside_9.0_RichterScale.html";
+//links[8] = "Outside_9.0_RichterScale.html";
 
 function openLink()
 {
@@ -138,7 +170,7 @@ function openLink()
 
 
 
-/* 
+
 //timer
 var sec = 45;
 var time = setInterval(myTimer, 1000);
@@ -152,9 +184,10 @@ function myTimer()
     {
         clearInterval(time);
         alert("Time's up! :( ");
+        openLink();
     }
 }
-*/
+
 /*
  function allowDrop(ev)
     {
@@ -179,49 +212,5 @@ function myTimer()
 
 
 
-//dragging game; I will edit this, but it's not working right now so I kept the original code.
-//Citation: https://github.com/TylerPottsDev/drag-n-drop/blob/master/main.js
-const list_items = document.querySelectorAll('.list-item'); //assign list_items to .list-item div
-const lists = document.querySelectorAll('.list'); //assign list(2 empty boxes) inside .list div
-
-let draggedItem = null;
-
-for (let i = 0; i < list_items.length; i++) {
-	const item = list_items[i];
-
-	item.addEventListener('dragstart', function () {
-		draggedItem = item;
-		setTimeout(function () {
-			item.style.display = 'none';
-		}, 2)
-	});
-
-	item.addEventListener('dragend', function () {
-		setTimeout(function () {
-			draggedItem.style.display = 'inline-block';
-			draggedItem = null;
-		}, 2);
-	})
-
-	for (let j = 0; j < lists.length; j++) {
-		const list = lists[j];
-
-		list.addEventListener('dragover', function (e) {
-			e.preventDefault();
-		});
-		
-		list.addEventListener('dragenter', function (e) {
-			e.preventDefault();
-		});
-
-		list.addEventListener('dragleave', function (e) {
-		});
-
-		list.addEventListener('drop', function (e) {
-			console.log('drop');
-			this.append(draggedItem);
-		});
-	}
-}
 
 
