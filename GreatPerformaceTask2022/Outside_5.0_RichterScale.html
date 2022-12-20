@@ -13,14 +13,36 @@
         </p>
         <br>
         <div class="container">
-            <button id="button1" onclick="todo_minus2points()">
+            <div class="show_reason_for_points"></div>
+            <!--button class="question" id="answer1" onclick="todo_minus2points()">
                 Hang onto a tree and hide in it
             </button>
-            <button id="button2" onclick="todo_minus 2points()">
+            <button class="question" id="answer2" onclick="todo_minus 2points()">
                 Hang onto to your car
-            </button>
+            </button-->
 
-            <button id="button3" onclick="todo_minus3points()">
+            <p id="timer"></p>
+            <div style="text-align: left; width: 300px; margin: 20px auto;">
+             <br/>
+                <input type="radio" name=question class="question"  id="answer" onClick="submit_answer(this); " value="-2"  /> 
+                <label for="answer">
+                      Hang onto a tree and hide in it
+                
+                </label>
+             <br/>
+            <input type="radio" name=question class="question"  id="answer2" onClick="submit_answer(this); " value="-2" />  
+                <label for=answer2>
+                      Hang onto to your car
+                
+                </label>
+           
+            </div>
+            <p id="a1"></p>
+            
+             <button class="next" id="next" onclick="submit_answer_next();">Next</button>
+            
+            
+            <button class="question" id="answer3" onclick="todo_minus3points()">
                 Go home
             </button>
         </div>

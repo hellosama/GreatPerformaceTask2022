@@ -13,15 +13,35 @@
 
         </p>
         <br>
+         
         <div class="container">
-            <button class="button1" onclick="todo_minus1point()">
-                Eat Soup
-            </button>
-            <button id="button2" onclick="todo_0points()">
-                Go to earthquake shelter area.
-            </button>
-
-            <button id="button3" onclick="goToNextPage('AtHome.html')">
+            <div class="show_reason_for_points"></div>
+           
+            <p id="timer"></p>
+            <div style="text-align: left; width: 300px; margin: 20px auto;">
+             <br/>
+                <input type="radio" name=question class="question"  id="answer" onClick="submit_answer(this); " value="-1"  /> 
+                <label for="answer">
+                     Eat Soup
+                
+                </label>
+             <br/>
+            <input type="radio" name=question class="question"  id="answer2" onClick="submit_answer(this); " value="0" />  
+                <label for=answer2>
+                      Go to earthquake shelter area.
+                
+                </label>
+            
+           
+            
+           
+            </div>
+            <p id="a1"></p>
+            
+            <button class="next" id="next" onclick="submit_answer_next();">Next</button>
+            
+            
+            <button class="question" id="answer3" onclick="goToNextPage('AtHome.html')">
                 Go home.
             </button>
         </div>

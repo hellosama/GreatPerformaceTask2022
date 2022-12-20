@@ -19,10 +19,12 @@ function showpoints()
 }
 function addToValue(number)
 {
-     var points_local= parseInt(localStorage.getItem('myValue'));
-    points_local += number;
+    var points_local= parseInt(localStorage.getItem('myValue'));
+    console.log(" current point"+ points_local);
+    points_local = parseInt(points_local) + parseInt (number);
     localStorage.setItem("myValue", points_local);
-   
+    console.log(" New point"+ points_local);
+    return points_local;
 }
 
 function resetpoints() 
@@ -41,54 +43,54 @@ function goToNextPage(nextPage)
 function todo_0points()
 { 
     addToValue(0);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 function todo_1point()
 { 
     addToValue(1);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 
 function todo_2points()
 { 
     addToValue(2);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 
 function todo_3points()
 { 
     addToValue(3);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 
 function todo_minus1point()
 { 
     addToValue(-1);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 
 function todo_minus2points()
 { 
     addToValue(-2);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 function todo_minus3points()
 { 
     addToValue(-3);
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
    
 }
 
 
 function todo_reset()
 {
-    goToNextPage('Points.html');
+    goToNextPage('Points_for_house.html');
     resetpoints();
 }
 
@@ -98,15 +100,16 @@ if(points == 0)
 }
 
 var houses = new Array();
-houses[0] = "FirstPage.html";
-houses[1] = "House_2.0_RichterScale.html";
-houses[2] = "House.0_RichterScale.html";
-houses[3] = "House_4.0_RichterScale.html";
-houses[4] = "House_5.0_RichterScale.html";
-houses[5] = "House_6.0_RichterScale.html";
-houses[6] = "House_7.0_RichterScale.html";
-houses[7] = "House_8.0_RichterScale.html";
-houses[8] = "House_9.0_RichterScale.html";
+//houses[0] = "FirstPage.html";
+houses[0] = "House_2.0_RichterScale.html";
+houses[1] = "House_3.0_RichterScale.html";
+houses[2] = "House_4.0_RichterScale.html";
+houses[3] = "House_5.0_RichterScale.html";
+houses[4] = "House_6.0_RichterScale.html";
+houses[5] = "House_7.0_RichterScale.html";
+houses[6] = "House_8.0_RichterScale.html";
+houses[7] = "House_9.0_RichterScale.html";
+houses[8] = "Congrats.html";
 
 function openLink_House()
 {
@@ -116,3 +119,79 @@ function openLink_House()
     
 }
 
+
+function house_submit_answer(e){
+     ID = e.value;
+    localStorage.setItem("myanswer", ID);
+     
+   
+}
+
+function house_submit_answer_next()
+{
+    ID = localStorage.getItem("myanswer");
+    if(isNaN(ID))
+    {
+    alert("select answer");
+    }
+    
+    document.getElementById("a1").innerHTML = ''; 
+    points =  addToValue(ID);
+    
+    document.getElementById("a1").innerHTML =  ID+" point";; 
+  //  localStorage.setItem("myanswer", 0);
+    
+    setTimeout(function(){
+      points = parseInt(localStorage.getItem('myValue'));
+
+        if(points <= 0)
+            {
+                console.log(" my value : "+ points);
+                resetpoints();
+
+            } else{
+                  goToNextPage('Points_for_house.html');
+            }
+    },3000);
+   
+
+}
+
+//timer
+var sec = 45;
+var time = setInterval(myTimer, 1000);
+
+//used stackoverflow website for this
+function myTimer()
+{
+    document.getElementById('timer').innerHTML = sec + "seconds left";
+    sec--;
+    if(sec == -1)
+    {
+        clearInterval(time);
+        alert("Time's up! :( ");
+        openLink_House();
+    }
+}
+var quotes=new Array();
+quotes[0]="<q>Fun Fact: They are scary</q>";
+quotes[1]="<q>Fun Fact: They are terrifying!</q>";
+quotes[2]="<q>Fun Fact: I can't wait for APCS Principles!</q>";
+quotes[3]="<q>Fun Fact: I wish that APCS Principles met 7 days a week!</q>";
+quotes[4]="<q>Fun Fact: APCS Principles is nonstop fun!</q>";
+quotes[5]="<q>Fun Fact: I'm so lucky; I take APCS Principles!</q>";
+quotes[6]="<q>Fun Fact: APCS Principles makes my day fabulous!</q>";
+quotes[7]="<q>Fun Fact: I wish APCS Principles lasted all day!</q>";
+quotes[8]="<q>Fun Fact: Do you know what's more fun than Disneyland? APCS Principles!</q>";
+quotes[9]="<q>Fun Fact: APCS Principles is my happy place!</q>";
+quotes[10]="<q>Fun Fact: Mr. DeRuiter rarely knows what he's talking about.</q>";
+
+
+function getQuote(){
+        let output = "";
+        let quotesIndex = Math.floor(Math.random() * quotes.length);
+        output += quotes[quotesIndex] + "<br>";
+    //    let namesIndex = Math.floor(Math.random() * names.length);
+    //    output += " - " + names[namesIndex] + "<br>";
+        document.getElementById("result").innerHTML = output;
+}

@@ -9,21 +9,75 @@
     </head>
     <body>
         <p id="page">
-            The earthquake is now at a 5.0. Your house is shaking and you can't work properly. What do you do?
-
+            YOLO [name]. The earthquake is now at a 5.0. An Earthquake is escalating. 
         </p>
         <br>
-        <div class="container1">
+        <!--div class="container1">
             <button id="button1" onclick="goToNextPage('Outside.html')">
-                Go outside <!-- You are outside now; + 0 lives-->
+                Go outside <!-- You are outside now; + 0 lives--
             </button>
 
             <button id="button2" onclick="todo_minus1point()">
-                Eat a snack <!-- +1 life-->
+                Eat a snack <!-- +1 life--
             </button>
             <button id="button3" onclick="todo_1point()">
-                Gather some clothes <!-- +1 life-->
+                Gather some clothes <!-- +1 life--
             </button>
+            <label><input type="radio" name="Course" value="Apple">Apple</label>
+            <label><input type="radio" name="Course" value="Algebra 2">Flashlight</label>
+            <label><input type="radio" name="Course" value="PreCalculus">Lamp</label>
+            <label><input type="radio" name="Course" value="Geometry">First Aid Kit</label>
+        </div-->
+  <!--      
+5.0: 
+
+YOLO [name]. An Earthquake is escalating. 
+
+Option 1: Drop, get cover, hold onto a table.
+
+You receive 1 life. 
+
+Option 2: Stop, drop and roll
+
+You lose 1 life. This is what you should do for a fire safety drill. 
+
+Option 3: Stop, Get a blanket, sleep
+
+You lose 1 life. You should be alert right now. -->
+                
+        <!--------- Start   ------->
+        
+        <p id="timer"></p>
+        <div class="container">
+            <div class="show_reason_for_points">
+            </div>
+            
+    <div style="text-align: left; width: 500px; margin: 20px auto;">
+         <br/>   
+        <input type="radio" name=question class="question"  id="answer" onClick="house_submit_answer(this)" value="1" /> 
+                <label for="answer">
+                    Option 1: Drop, get cover, hold onto a table.
+                </label>
+             <br/>
+        <br/>
+            <input type="radio" name=question class="question"  id="answer2" onClick="house_submit_answer(this)" value="-1" />  
+                <label for=answer2>
+                      Option 2: Stop, drop and roll
+                </label>
+             <br/>
+        <br/>
+            <input type="radio" name=question class="question"  id="answer3" onClick="hosue_submit_answer(this)" value="-1" /> 
+                
+                <label for="answer3">
+                     Option 3: Stop, Get a blanket, sleep
+                </label>
+            
+           
+            </div>
+            
+            <p id="a1"></p>
+            <button class="next" id="next" onclick="house_submit_answer_next()">Next</button>
         </div>
+        <!--------- End   ------->
     </body>
 </html>

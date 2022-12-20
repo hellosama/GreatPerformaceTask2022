@@ -9,22 +9,60 @@
     </head>
     <body>
         <p id="page">
-            The earthquake is now at a 2.0. You don’t have to do much just try to obtain lifespans.
+            Good afternoon [name]. You can get free lifespans here. Choose the best items to help you survive.
 
         </p>
         <br>
-        <div class="container1">
-            <button id="button1" onclick="goToNextPage('Outside.html')">
-                Take a walk <!-- You are outside now; + 0 lives-->
-            </button>
+<!--------- Start
+2.0: 
+Good afternoon [name]. You can get free lifespans here. Choose the best items to help you survive.
 
-            <button id="button2" onclick="todo_1point()">
-                Eat a snack <!-- +1 life-->
-            </button>
-            <button id="button3" onclick="todo_1point()">
-                Gather some clothes <!-- +1 life-->
-            </button>
+Option 1: Hairbrush, glass bottle, TV
+
+You receive 0 points. None of these items 
+
+Option 2: Flashlight, First Aid Kit, radio
+
+You receive 3 lives. These are some of the best items to take. 
+
+Option 3: Hair drier, food, water. 
+
+You receive 2 lives. A hair drier shouldn’t be your priority. 
+------->
+        
+        <p id="timer"></p>
+        <div class="container">
+            <div class="show_reason_for_points">
+            </div>
+            
+    <div style="text-align: left; width: 500px; margin: 20px auto;">
+         <br/>   
+        <!--input type="radio" name=question class="question"  id="answer" onClick="goToNextPage('Outside.html')" value="0" /--> 
+        <input type="radio" name=question class="question"  id="answer" onClick="house_submit_answer(this)" value="0" /> 
+                <label for="answer">
+                    Option 1: Hairbrush, glass bottle, TV
+               
+                </label>
+             <br/>
+        <br/>
+            <input type="radio" name=question class="question"  id="answer2" onClick="house_submit_answer(this); " value="3" />  
+                <label for=answer2>
+                      Option 2: Flashlight, First Aid Kit, radio
+                </label>
+             <br/>
+        <br/>
+            <input type="radio" name=question class="question"  id="answer3" onClick="house_submit_answer(this); " value="2" /> 
+                
+                <label for="answer3">
+                    Option 3: Hair drier, food, water. 
+                </label>
+            
+           
+            </div>
+            
+            <p id="a1"></p>
+            <button class="next" id="next" onclick="house_submit_answer_next();">Next</button>
         </div>
-
+        <!--------- End   ------->
     </body>
 </html>

@@ -7,18 +7,22 @@
         <script src="homepg.js"></script>
         
     </head>
-    <body>
+    <body onload="display_name()">
+        
+        <div>
+        Hello <span id="username"> </span>,
+        </div>
         <p id="page">
             An Earthquake is starting! You have just woken up and are still in your bed. What do you do? 
             
         </p>
         <br>
         <div class="container">
-            <button id="button1" onclick="goToNextPage('AtHome.html')">
+            <button id="button1" onclick="goToNextPage('AtHome.html'); reset_default()">
                 Drop down onto your hands and knees under your desk! Stay at home for now!
             </button>
 
-            <button id="button2" onclick="goToNextPage('Outside.html')">
+            <button id="button2" onclick="goToNextPage('Outside.html'); reset_default()">
                 Group with your neighbors
             </button>
         </div>

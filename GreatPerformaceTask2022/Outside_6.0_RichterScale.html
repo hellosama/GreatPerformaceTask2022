@@ -13,16 +13,46 @@
         </p>
         <br>
         <div class="container">
-            <button id="button1" onclick="todo_1point()">
+            <div class="show_reason_for_points"> </div>
+            <!--button class="question" id="answer1" onclick="todo_1point()">
                 Run to your car; you need materials
             </button>
-            <button id="button2" onclick="todo_minus1point()">
+            <button class="question" id="answer2" onclick="todo_minus1point()">
                 Group with your neighbors heading back to their homes
             </button>
 
-            <button id="button3" onclick="todo_2points()">
+            <button class="question" id="answer3" onclick="todo_2points()">
                 Move to a clear area
-            </button>
+            </button-->
+            
+            
+            <p id="timer"></p>
+            <div style="text-align: left; width: 500px; margin: 20px auto;">
+             <br/>
+                <input type="radio" name=question class="question"  id="answer" onClick="submit_answer(this); " value="1"  /> 
+                <label for="answer">
+                       Run to your car; you need materials
+                </label>
+             <br/>
+                <br/>
+            <input type="radio" name=question class="question"  id="answer2" onClick="submit_answer(this); " value="-1" />  
+                <label for=answer2>
+                       Group with your neighbors heading back to their homes
+                
+                </label>
+            <br/>
+                <br/>
+                 <input type="radio" name=question class="question"  id="answer3" onClick="submit_answer(this); " value="2" />  
+                <label for=answer3>
+                       Move to a clear area
+                </label>
+           
+            </div>
+            <p id="a1"></p>
+            
+             <button class="next" id="next" onclick="submit_answer_next();">Next</button>
+            
+            
         </div>
 
     </body>
