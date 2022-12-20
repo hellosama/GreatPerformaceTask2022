@@ -132,6 +132,9 @@ function submit_answer(e){
 }
 
 function submit_answer_next(){
+   
+    document.getElementById("next").setAttribute("class","hide");
+    
      ID = localStorage.getItem("myanswer");
     
     if(isNaN(ID)){
@@ -139,6 +142,7 @@ function submit_answer_next(){
     }
     
      document.getElementById("a1").innerHTML = ''; 
+     document.getElementById("a1").setAttribute("class","show");
  //    document.getElementById("a2").innerHTML = ''; //document.getElementById("a3").innerHTML = ''; 
    /* 
     if(ID ==1){
@@ -327,7 +331,8 @@ function myTimer()
     {
         clearInterval(time);
         alert("Time's up! :( ");
-        openLink();
+        //openLink();
+         goToNextPage('AutomaticLoss.html');
     }
 }
 

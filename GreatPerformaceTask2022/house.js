@@ -13,9 +13,32 @@ points = parseInt(localStorage.getItem('myValue'));
 //var points=4;
 
 console.log(points);
+
+var houses_stage = parseInt(localStorage.getItem('houses_stage'));
+
+if(isNaN(houses_stage)){
+    localStorage.setItem("houses_stage", 0);
+}
+
+console.log(" Point: "+ points);
+
+console.log(" houses_stage: "+ houses_stage);
+
 function showpoints()
 {
+      ID = parseInt(localStorage.getItem("myanswer"));
+    console.log("ID "+ ID);
+     if(ID == 0){
+        document.getElementById("point").setAttribute("class","win-loss");
+    }else if(ID > 0){
+        document.getElementById("point").setAttribute("class","win");
+    }else{
+          document.getElementById("point").setAttribute("class","loss");
+    }
     document.getElementById("point").innerHTML = "Points = " + points;
+    localStorage.setItem("myanswer", '');
+    
+    
 }
 function addToValue(number)
 {
@@ -29,6 +52,9 @@ function addToValue(number)
 
 function resetpoints() 
 {
+    
+    localStorage.setItem('houses_stage', 0);
+    
     let points = 0;
     localStorage.setItem('myValue', points);
     goToNextPage('AutomaticLoss.html');
@@ -120,6 +146,38 @@ function openLink_House()
 }
 
 
+function openLink_House()
+{
+     var i = Math.floor(Math.random() * houses.length);
+   
+    var houses_stage = parseInt(localStorage.getItem('houses_stage'));
+    localStorage.setItem('houses_stage', houses_stage + 1);
+     var houses_stage = parseInt(localStorage.getItem('houses_stage'));
+  //  alert('stage   '+ stage + '   link '+ i);
+
+    
+    
+console.log(" i: "+ i);
+
+console.log(" houses_stage: "+ houses_stage);
+   if(houses_stage >= 5 && i==8 ){
+       
+        location.replace(houses[i]);
+       
+    }else  if(houses_stage < 5 && i==8){
+         var i = Math.floor(Math.random() * houses.length);
+        location.replace(houses[i]);
+        
+    }else{
+        
+    location.replace(houses[i]);
+    }
+   
+    localStorage.setItem('myValue', points);
+   
+    return false;
+}
+
 function house_submit_answer(e){
      ID = e.value;
     localStorage.setItem("myanswer", ID);
@@ -127,8 +185,11 @@ function house_submit_answer(e){
    
 }
 
+  
+   
 function house_submit_answer_next()
 {
+     document.getElementById("next").setAttribute("class","hide");
     ID = localStorage.getItem("myanswer");
     if(isNaN(ID))
     {
@@ -140,7 +201,7 @@ function house_submit_answer_next()
     
     document.getElementById("a1").innerHTML =  ID+" point";; 
   //  localStorage.setItem("myanswer", 0);
-    
+      document.getElementById("a1").setAttribute("class","show");
     setTimeout(function(){
       points = parseInt(localStorage.getItem('myValue'));
 
@@ -170,7 +231,8 @@ function myTimer()
     {
         clearInterval(time);
         alert("Time's up! :( ");
-        openLink_House();
+        localStorage.setItem('houses_stage', 0);
+        goToNextPage('AutomaticLoss.html');
     }
 }
 var quotes=new Array();
