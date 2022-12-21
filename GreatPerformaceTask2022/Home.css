@@ -1,43 +1,117 @@
 body{
     background-image: url("unnamed.jpg");
-    background-repeat: repeat;
-    background-attachment: fixed;
-    background-position: center;
-    background-size: 100%;
     text-align: center;
+    margin-top: 80px;
+    font-family: cursive;
+    font-size: 18px;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+button{
+    width: 150px;
+    height: 40px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    font-family: monospace;
 }
 
-#page{
-    margin-top: 300px;
-    color:crimson;
+#button1{
+    width: 350px;
+    height: 80px;
+    font-size: 18px;
+}
+
+#button2{
+    width: 350px;
+    height: 80px;
+    font-size: 18px;
+}
+input[type=radio]{
+    width: 30px;
+    height: 30px;
+}
+.question{
+    font-family: monospace;
+    font-size: 20px;
+    border-radius: 5px;
+    border-bottom-style: hidden;
+    background: #fff;
+    width: 150px;
+    height: 50px;
+}
+
+
+.container label {
+    background: #fff;
+    font-size: 18px;
+    padding: 10px 5px;
+    margin: 10px;
+    line-height: 49px;
+    border: 1px solid #111;
+    border-radius: 5px;
+    font-family: monospace;
+}
+.result {
+    background: #fff;
+    width: 500px;
+    border: 1px solid #111;
+    margin: 10px auto;
+   padding: 20px;
+    border-radius: 20px;
+}
+.result q{
+    padding: 10px;
     text-align: center;
-    font-family: cursive;
-    font-size: 40px;
+    font-size: 20px;
+}
+
+.win{
+    background-color: green;
+    
+}
+.loss{
+    background-color: red;
+}
+.win-loss{
+     background-color: pink;
+}
+.next{
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.hide{
+    display: none;
+}
+.show{
+    display: block !important;
+}
+#a1{
+    background: green;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+    font-size: 18px;
     font-weight: bold;
+    display: none;
 }
 
-.container{
-    margin-top: 100px;
-    text-align: center;
+#timer{
+    background-color: azure;
+    
 }
-
-#button1 {
-    font-family: cursive;
-    font-size: 40px;
+#page{
+    background: #fff;
+    font-size: 18px;
+    padding: 10px 5px;
+    margin: 10px;
+    line-height: 49px;
+    border: 1px solid #111;
+    border-radius: 5px;
+    font-family: monospace;
 }
-
-#button2 {
-    font-family: cursive;
-    font-size: 40px;
-}
-
-.at_home
-{
-    background-image: url("home.gif");
-    background-repeat: repeat;
-    background-attachment: fixed;
-    background-position: center;
-    background-size: 100%;
-    text-align: center;
-}
-

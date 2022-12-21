@@ -2,63 +2,43 @@
 <html lang="en" dir="ltr">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>SITUATION</title>
-        <style>
-             #div1, #div2 {
-                  float: left;
-                  width: 100px;
-                  height: 35px;
-                  margin: 10px;
-                  padding: 10px;
-                  border: 1px solid black;
-                }
-        </style>
+        <title>Avoider Game with JavaScript</title>
+        <link rel="stylesheet" href="First.css">
+        <script src="homepg.js"></script>
+
     </head>
     <body>
-        <p id="page">
-            The earthquake is now at a 8.0. The trees are falling and you are having trouble walking. You also see a group of people leaving their homes screaming their heads off. What do you do? 
-        </p>
-        <br>
-
-        <div class="container1">
-            <button class="button" onclick="goToNextPage('Points.html'); resetpoints();">
-                Run to your car; you need materials
-            </button>
-            <button id="button" onclick="openLink()">
-                Group with your neighbors heading back to their homes
-            </button>
-
-            <button id="button" onclick="openLink()">
-                Move to a clear area
-            </button>
-        <!--
-            <asp:DataList ID="d1Products" RepeatDirections="Horizontal" RepeatColumns="3" runat="server">
-            </asp:DataList>
-            <div id="div1" ondrop="drop(event)" ondragover="allowDrop(event)" data-drop="drag1"></div>
-            <div id="div2" ondrop="drop(event)" ondragover="allowDrop(event)" data-drop="drag2"></div>
-            <div id="move">
-                <img id="drag1" src="apple.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
-                <img id="drag2" src="flashlight.jpg" draggable="true" ondragstart="drag(event)" width="50" height="50">
-                <img id="drag3" src="phonebattery.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
-                <img id="drag4" src="radio.png" draggable="true" ondragstart="drag(event)" width="50" height="50">
+        <div class="container">
+            <div class="show_reason_for_points"> </div>
+            <p id="page">
+            The earthquake is now at a 9.0. A building has fell and you are hurt.
+            </p>
+            
+             <p id="timer"></p>
+            <div style="text-align: left; width: 500px; margin: 20px auto;">
+             <br/>
+                <input type="radio" name=question class="question"  id="answer" onClick="submit_answer(this); " value="-1"  /> 
+                <label for="answer">
+                       Run to some shelter
+                </label>
+             <br/>
+                <br/>
+            <input type="radio" name=question class="question"  id="answer2" onClick="submit_answer(this); " value="0" />  
+                <label for=answer2>
+                       Heal yourself with a first aid kit by asking someone for help.
+                
+                </label>
+            <br/>
+                <br/>
+                 <input type="radio" name=question class="question"  id="answer3" onClick="submit_answer(this); " value="-1" />  
+                <label for=answer3>
+                       Move to a clear area.
+                </label>
+           
             </div>
--->
-            <header>
-			<h1>DRAG n DROP</h1>
-            </header>
-            <div class="lists">
-                    <div id="div1" ondrop="drop(event)" ondragover="allowDrop(event)">
-                        <img src="apple.png" draggable="true" ondragstart="drag(event)" id="drag1" width="88" height="31">
-                    </div>
-
-                    <div id="div2" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
-            </div>
+            <p id="a1"></p>
+            
+             <button class="next" id="next" onclick="submit_answer_next();">Next</button>
         </div>
-        <script src="homepg.js"></script>
-    </body> 
+    </body>
 </html>
-
-    
-<!--Still working on making this work-->

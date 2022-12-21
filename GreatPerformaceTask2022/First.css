@@ -61,7 +61,7 @@ input[type=radio]{
     border-radius: 20px;
 }
 .result q{
-     padding: 10px;
+    padding: 10px;
     text-align: center;
     font-size: 20px;
 }
@@ -97,4 +97,9 @@ input[type=radio]{
     font-size: 18px;
     font-weight: bold;
     display: none;
+}
+
+#timer{
+    background-color: azure;
+    
 }

@@ -3,31 +3,15 @@
     <head>
         <meta charset="UTF-8">
         <title>SITUATION</title>
-       <link rel="stylesheet" href="House.css">
-        <script src="house.js"></script>
-        
+        <link rel="stylesheet" href="House.css">
+        <script src="house.js"></script>     
     </head>
     <body>
         <p id="page">
-            The earthquake is now at a 4.0. Let's face it, you're already outside. Press "Go outside".
+            The earthquake is now at a 9.0. The house is burning completely. What do you do?
 
         </p>
-        <br>
-        <!--div class="container1">
-            <button id="button1" onclick="goToNextPage('Outside.html')">
-                Take a walk <!-- You are outside now; + 0 lives--
-            </button>
-
-            <button id="button2" onclick="todo_1point()">
-                Eat a snack <!-- +1 life--
-            </button>
-            <button id="button3" onclick="todo_1point()">
-                Gather some clothes <!-- +1 life--
-            </button>
-
-        </div-->
-        <!--------- Start   ------->
-        
+        <br>     
         <p id="timer"></p>
         <div class="container">
             <div class="show_reason_for_points">
@@ -35,23 +19,23 @@
             
         <div style="text-align: left; width: 500px; margin: 20px auto;">
          <br/>   
-        <input type="radio" name=question class="question"  id="answer" onClick="house_submit_answer(this)" value="0" /> 
+        <input type="radio" name=question class="question"  id="answer" onClick="house_submit_answer(this)" value="-2" /> 
                 <label for="answer">
-                    Take a walk 
+                    Stay inside.
                
                 </label>
              <br/>
         <br/>
-            <input type="radio" name=question class="question"  id="answer2" onClick="house_submit_answer(this)" value="1" />  
+            <input type="radio" name=question class="question"  id="answer2" onClick="house_submit_answer(this)" value="-1" />  
                 <label for=answer2>
-                      Eat a snack
+                    Throw a party!
                 </label>
              <br/>
         <br/>
             <input type="radio" name=question class="question"  id="answer3" onClick="house_submit_answer(this)" value="1" /> 
                 
                 <label for="answer3">
-                     Gather some clothes
+                     Run outside with essentials
                 </label>
             
            
